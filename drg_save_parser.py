@@ -37,6 +37,8 @@ import json
 import sys
 from pathlib import Path
 
+from core.save_reader import read_stable_save
+
 
 # ------------------------------------------------------------------ base reading
 def read_fstring(data: bytes, pos: int):
@@ -350,7 +352,7 @@ def parse_classes(data: bytes) -> list[dict]:
 # ------------------------------------------------------------------ main API
 def parse_save(path: str, enemy_names: dict | None = None) -> dict:
     """Read the whole save and return a dict with everything that matters."""
-    data = Path(path).read_bytes()
+    data = read_stable_save(path)
     if data[:4] != b"GVAS":
         raise ValueError("Não parece um save GVAS válido (magic 'GVAS' ausente).")
 
