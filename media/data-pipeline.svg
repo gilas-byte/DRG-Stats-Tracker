@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">DRG Stats Tracker data pipeline</title>
+  <desc id="desc">The game save flows through the stable save reader and GVAS parser. The parser feeds daily snapshots and live dashboard data. Catalogs inform the parser; the watcher triggers snapshots, which are stored in SQLite and visualized in the dashboard.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#d4a952"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="298" rx="12" fill="#191d21" stroke="#485057"/>
+  <g stroke="#d4a952" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M182 113 H208"/>
+    <path d="M365 113 H391"/>
+    <path d="M548 113 H574"/>
+    <path d="M731 113 H757"/>
+    <path d="M469 205 V146"/>
+    <path d="M652 205 V146"/>
+    <path d="M835 145 V204"/>
+    <path d="M469 81 V43 H936 V237 H914" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="#252b31" stroke="#65717a" stroke-width="1.25">
+    <rect x="27" y="82" width="155" height="62" rx="6"/>
+    <rect x="210" y="82" width="155" height="62" rx="6"/>
+    <rect x="393" y="82" width="155" height="62" rx="6"/>
+    <rect x="576" y="82" width="155" height="62" rx="6"/>
+    <rect x="759" y="82" width="155" height="62" rx="6"/>
+    <rect x="393" y="206" width="155" height="62" rx="6"/>
+    <rect x="576" y="206" width="155" height="62" rx="6"/>
+    <rect x="759" y="206" width="155" height="62" rx="6" stroke="#d4a952" stroke-width="2"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#f0f2f4" font-size="14" font-weight="bold">
+    <text x="104" y="109">DRG SAVE</text>
+    <text x="287" y="109">STABLE READER</text>
+    <text x="470" y="109">GVAS PARSER</text>
+    <text x="653" y="109">SNAPSHOT</text>
+    <text x="836" y="109">SQLITE</text>
+    <text x="470" y="232">CATALOGS</text>
+    <text x="653" y="232">WATCHER</text>
+    <text x="836" y="232" fill="#e8bc68">DASHBOARD</text>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#bbc3c9" font-size="12">
+    <text x="104" y="127">Player .sav</text>
+    <text x="287" y="127">Read &amp; retry</text>
+    <text x="470" y="127">Decode binary</text>
+    <text x="653" y="127">Capture daily state</text>
+    <text x="836" y="127">Local history</text>
+    <text x="470" y="250">GUIDs &amp; stats</text>
+    <text x="653" y="250">Observe changes</text>
+    <text x="836" y="250">Streamlit</text>
+    <text x="705" y="34" fill="#e8bc68">Current save data</text>
+  </g>
+</svg>
