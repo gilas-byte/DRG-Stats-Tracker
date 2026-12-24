@@ -7,6 +7,11 @@ and displays kills, progression and overclock completion in a Streamlit dashboar
 
 > **English** below · **Português** [mais abaixo](#drg-stats-tracker-pt-br)
 
+> [!NOTE]
+> **Temporary development hiatus**
+>
+> Active development, including DRG Operations, is temporarily paused for the year-end holidays. The project has not been abandoned; development is planned to resume in 2027.
+
 <p align="center">
   <img src="media/dashboard.gif" alt="DRG Stats Tracker dashboard: kills per species, progress over time and overclock completion" width="85%">
 </p>
@@ -211,6 +216,11 @@ Study project focused on reverse engineering, ETL and data visualization.
 ---
 
 # DRG Stats Tracker (PT-BR)
+
+> [!NOTE]
+> **Pausa temporária no desenvolvimento**
+>
+> O desenvolvimento, incluindo o DRG Operations, está temporariamente pausado durante as férias de fim de ano. O projeto não foi abandonado; a previsão é retomar o desenvolvimento em 2027.
 
 Lê saves de **Deep Rock Galactic**, armazena o histórico de estatísticas em SQLite
 e exibe kills, evolução e progresso de overclocks em um dashboard Streamlit.
